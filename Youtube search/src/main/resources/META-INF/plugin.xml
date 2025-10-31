@@ -1,0 +1,16 @@
+<idea-plugin>
+    <id>com.example.youtube-search</id>
+    <name>YouTube Search</name>
+    <version>1.0.0</version>
+    <vendor email="">Your Name</vendor>
+
+    <actions>
+        <action
+                id="SearchInYoutubeAction"
+                class="com.GogiSun.youtube.SearchYoutubeAction"
+                text="Search in YouTube"
+                description="Search selected text on YouTube">
+            <keyboard-shortcut keymap="$default" first-keystroke="ctrl alt shift U"/>
+        </action>
+    </actions>
+</idea-plugin>
